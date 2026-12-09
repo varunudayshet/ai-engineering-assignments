@@ -1,0 +1,74 @@
+{
+  "port": 3003,
+  "path": "/career/analyze",
+  "requests": [
+    {
+      "name": "Backend with Node.js",
+      "body": {
+        "targetRole": "Backend Developer",
+        "currentSkills": [
+          "JavaScript",
+          "Node.js",
+          "Express",
+          "MongoDB"
+        ],
+        "experienceLevel": "Fresher",
+        "location": "India"
+      }
+    },
+    {
+      "name": "Frontend with React",
+      "body": {
+        "targetRole": "Frontend Developer",
+        "currentSkills": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React"
+        ],
+        "experienceLevel": "Fresher",
+        "location": "India"
+      }
+    },
+    {
+      "name": "AI Engineer beginner",
+      "body": {
+        "targetRole": "AI Engineer",
+        "currentSkills": [],
+        "experienceLevel": "Fresher",
+        "location": "India"
+      }
+    },
+    {
+      "name": "Different location",
+      "body": {
+        "targetRole": "Backend Developer",
+        "currentSkills": [
+          "Node.js"
+        ],
+        "experienceLevel": "Fresher",
+        "location": "Germany"
+      }
+    },
+    {
+      "name": "Eight weeks (bonus)",
+      "body": {
+        "targetRole": "Backend Developer",
+        "currentSkills": [
+          "Node.js"
+        ],
+        "experienceLevel": "Fresher",
+        "location": "India",
+        "weeksAvailable": 8
+      }
+    },
+    {
+      "name": "Missing target role",
+      "body": {
+        "currentSkills": [],
+        "experienceLevel": "Fresher",
+        "location": "India"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "ai-engineering-week-1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Six backend AI applications: Gemini SDK, LangChain, search agents and custom tools",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start:01": "node 01-customer-support/server.js",
+    "start:02": "node 02-interview-evaluator/server.js",
+    "start:03": "node 03-career-research/server.js",
+    "start:04": "node 04-university-helpdesk/server.js",
+    "start:05": "node 05-expense-assistant/server.js",
+    "start:06": "node 06-shopping-advisor/server.js",
+    "demo": "node scripts/demo.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@google/genai": "3.8.0",
+    "@langchain/core": "1.5.2",
+    "@langchain/google": "0.2.18",
+    "@langchain/tavily": "1.2.1",
+    "dotenv": "18.0.10",
+    "express": "5.3.0",
+    "langchain": "1.6.10",
+    "zod": "4.6.7"
+  }
+}

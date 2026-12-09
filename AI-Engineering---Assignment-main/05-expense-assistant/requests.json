@@ -1,0 +1,64 @@
+{
+  "port": 3005,
+  "path": "/expenses/chat",
+  "requests": [
+    {
+      "name": "Total",
+      "body": {
+        "prompt": "How much have I spent?"
+      }
+    },
+    {
+      "name": "Food",
+      "body": {
+        "prompt": "How much did I spend on food?"
+      }
+    },
+    {
+      "name": "Combined question",
+      "body": {
+        "prompt": "Where am I spending the most money and how much budget is left?"
+      }
+    },
+    {
+      "name": "Proposed purchase",
+      "body": {
+        "prompt": "Can I spend another INR 8,000?"
+      }
+    },
+    {
+      "name": "Advice",
+      "body": {
+        "prompt": "How can I reduce expenses?"
+      }
+    },
+    {
+      "name": "Unknown category",
+      "body": {
+        "prompt": "How much did I spend on rent?"
+      }
+    },
+    {
+      "name": "Add without authorization (bonus)",
+      "body": {
+        "prompt": "Add an expense of 300 for food."
+      }
+    },
+    {
+      "name": "Add with authorization (bonus)",
+      "body": {
+        "prompt": "Add an expense of 300 for food.",
+        "authorizedExpense": {
+          "category": "food",
+          "amount": 300
+        }
+      }
+    },
+    {
+      "name": "Empty prompt",
+      "body": {
+        "prompt": ""
+      }
+    }
+  ]
+}
